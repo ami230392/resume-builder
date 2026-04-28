@@ -1,0 +1,44 @@
+{
+  "summary": "Product Marketing Manager with 7+ years of experience specializing in Software as a Service (SaaS) and B2B go-to-market (GTM) strategies. Proven track record of driving measurable results through high-impact campaigns, including lead generation, product adoption, and revenue growth. Expertise in positioning technology solutions, analyzing metrics to optimize Return on Investment (ROI), and building strong partnerships with cross-functional teams.",
+  "skills_order": {
+    "Product & Marketing": [
+      "Product Marketing",
+      "Go-to-Market (GTM) Strategy",
+      "Product Positioning",
+      "Product Messaging",
+      "Growth Marketing",
+      "Market Research",
+      "Competitive Analysis",
+      "User Research",
+      "Conversion Rate Optimization (CRO)",
+      "A/B Testing",
+      "Product Strategy",
+      "Product Discovery",
+      "Persona Creation"
+    ],
+    "Tools & Platforms": [
+      "LinkedIn Ads",
+      "Google Analytics",
+      "Google Ads",
+      "Facebook Ads",
+      "DCM (DoubleClick Campaign Manager)",
+      "Ad Operations"
+    ],
+    "Documentation": [
+      "Reporting & Analytics",
+      "Product Documentation",
+      "SOP Development"
+    ]
+  },
+  "bullet_order": {
+    "dentsu_global_services_paragon": [0, 1, 2, 3],
+    "omnicom_media_group_annalect": [0, 1],
+    "streamlyn_semisoft_private_limited": [0, 2, 3, 1],
+    "freelancing": [1, 0]
+  },
+  "title_overrides": {
+    "dentsu_global_services_paragon": "Senior Marketing Analyst",
+    "omnicom_media_group_annalect": "Senior Marketing Associate",
+    "streamlyn_semisoft_private_limited": "Marketing Operations Executive"
+  }
+}

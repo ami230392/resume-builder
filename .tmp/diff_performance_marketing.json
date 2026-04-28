@@ -1,0 +1,76 @@
+{
+  "summary": "Performance Marketing professional with 7+ years of experience leading end-to-end paid media campaigns across Search, Social, Display, and Programmatic channels. Proven ability to scale user acquisition, improve retention, and drive revenue growth by aligning campaign strategy with business KPIs including CAC, LTV, and ROI. Deep hands-on expertise across Google Ads, Meta Ads, LinkedIn Ads, and DCM — with a consistent track record of optimizing budgets, building attribution frameworks, and translating data into actionable insights across B2B and B2C markets.",
+  "skills_order": {
+    "Product & Marketing": [
+      "Growth Marketing",
+      "A/B Testing",
+      "Conversion Rate Optimization (CRO)",
+      "Go-to-Market (GTM) Strategy",
+      "Market Research",
+      "User Research",
+      "Competitive Analysis",
+      "Persona Creation",
+      "Product Marketing",
+      "Product Strategy",
+      "Product Positioning",
+      "Product Messaging",
+      "Product Discovery"
+    ],
+    "Tools & Platforms": [
+      "Google Ads",
+      "Facebook Ads",
+      "LinkedIn Ads",
+      "Google Analytics",
+      "DCM (DoubleClick Campaign Manager)",
+      "Ad Operations"
+    ],
+    "Documentation": [
+      "Reporting & Analytics",
+      "SOP Development",
+      "Product Documentation"
+    ]
+  },
+  "bullet_order": {
+    "dentsu_global_services_paragon": [0, 2, 1, 3],
+    "omnicom_media_group_annalect": [0, 1],
+    "streamlyn_semisoft_private_limited": [0, 3, 1, 2],
+    "freelancing": [0, 1]
+  },
+  "title_overrides": {
+    "dentsu_global_services_paragon": "Senior Performance Marketing Analyst"
+  },
+  "bullet_rewrites": {
+    "dentsu_global_services_paragon": [
+      "Owned end-to-end LinkedIn Ads campaign strategy for Microsoft Azure — defined audience segmentation, managed bid optimization, and continuously refined ad creatives and targeting parameters to drive a **10% increase in lead generation** while improving CAC efficiency across B2B enterprise segments.",
+      "Designed and executed a structured A/B testing programme across landing pages, systematically testing CTA placement, messaging hierarchy, and UX flow; applied winning variants across campaign funnels to achieve a **20% increase in sign-up conversion rate** and improve overall channel ROI.",
+      "Led performance marketing planning and execution for an E-commerce campaign across the Norway region — developed market-specific audience strategies, managed budget allocation across channels, and leveraged attribution data to drive a **25% lift in website traffic** and **30% growth in online revenue**.",
+      "Built and mentored a team of six interns in paid media operations, campaign performance analysis, and performance marketing best practices; all six were retained as full-time team members, directly contributing to team capacity and operational continuity."
+    ],
+    "omnicom_media_group_annalect": [
+      "Designed and implemented an advanced user segmentation strategy for a prominent US Liquor Brand using audience behavioural research and funnel analysis — restructured campaign targeting to eliminate low-intent spend, achieving a **20% reduction in ad budget** without impacting performance metrics or lead volume.",
+      "Proposed and built a standardised reporting framework with automated error-detection logic, enabling the team to identify campaign anomalies in real time and reallocate budget faster — increasing team operational efficiency by **25%** and accelerating the performance optimisation cycle."
+    ],
+    "streamlyn_semisoft_private_limited": [
+      "Delivered end-to-end performance campaigns using Google Campaign Manager (DCM) across Display and Video channels for multiple publisher clients — managed trafficking, pacing, and creative optimisation to drive a **30% increase in revenue** and consistently meet delivery KPIs.",
+      "Applied data-driven demographic and geo-targeted campaign strategies informed by attribution reporting, achieving a **20% increase in conversion rate** and outperforming industry benchmarks across key verticals.",
+      "Developed and implemented SOPs for campaign naming conventions and workflow standardisation across multiple news website accounts, reducing operational errors and improving cross-team efficiency by **20%**.",
+      "Produced performance-focused content pieces for Streamlyn Academy aligned with audience interest signals, driving a **35% increase in email subscriptions** through optimised CTAs and targeted content distribution."
+    ],
+    "freelancing": [
+      "Planned and independently managed Google Ads and Facebook Ads campaigns for a local real estate business — handled full-funnel strategy including keyword targeting, audience segmentation, creative testing, and bid management — resulting in a **20% increase in conversion rate** and significant revenue growth.",
+      "Revamped campaign landing pages through iterative A/B testing and implemented a customer segmentation strategy that matched ad messaging to buyer intent stages, generating a **25% boost in lead generation** and reducing cost-per-lead through elimination of low-performing audience segments."
+    ]
+  },
+  "jd_keywords": [
+    "Performance Marketing",
+    "Google Ads",
+    "Meta Ads",
+    "LinkedIn Ads",
+    "YouTube Ads",
+    "CAC",
+    "LTV",
+    "attribution",
+    "ROI",
+    "user acquisition"
+  ]
+}

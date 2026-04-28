@@ -1,0 +1,71 @@
+{
+  "font_size": 12.2,
+  "summary": "Performance Marketing professional with 7+ years of experience driving B2B lead generation and ROI-focused campaign outcomes across Google Ads and Meta Ads (Facebook Ads). Proven track record of owning end-to-end campaign strategy, landing page optimization, and A/B testing to improve Conversion Rate Optimization (CRO) and reduce Cost Per Lead (CPL). Experienced in data-driven decision making with strong GA4, reporting, and growth marketing expertise.",
+  "jd_keywords": [
+    "Performance Marketing",
+    "Google Ads",
+    "Meta Ads",
+    "Lead Generation",
+    "Landing Page Optimization",
+    "A/B Testing",
+    "GA4",
+    "Conversion Rate Optimization",
+    "ROAS",
+    "Cost Per Lead"
+  ],
+  "skills_order": {
+    "Product & Marketing": [
+      "A/B Testing",
+      "Conversion Rate Optimization (CRO)",
+      "Growth Marketing",
+      "Go-to-Market (GTM) Strategy",
+      "Market Research",
+      "User Research",
+      "Competitive Analysis",
+      "Product Marketing",
+      "Persona Creation",
+      "Product Positioning",
+      "Product Messaging",
+      "Product Strategy",
+      "Product Discovery"
+    ],
+    "Tools & Platforms": [
+      "Google Ads",
+      "Facebook Ads",
+      "Google Analytics",
+      "LinkedIn Ads",
+      "DCM (DoubleClick Campaign Manager)",
+      "Ad Operations"
+    ],
+    "Documentation": [
+      "Reporting & Analytics",
+      "SOP Development",
+      "Product Documentation"
+    ]
+  },
+  "title_overrides": {
+    "dentsu_global_services_paragon": "Senior Performance Marketing Analyst"
+  },
+  "bullet_rewrites": {
+    "dentsu_global_services_paragon": [
+      "Ran structured A/B tests across landing page CTAs, headline copy, and form layouts \u2014 driving a **20% lift in sign-up conversion rate**; documented test learnings into a reusable optimisation framework adopted across campaigns.",
+      "Executed paid performance campaigns for Microsoft Azure on LinkedIn Ads, improving qualified lead generation by **10%** through layered audience segmentation, intent-based targeting, and ongoing bid strategy refinement.",
+      "Owned end-to-end campaign strategy for Norway e-commerce market \u2014 from audience research and creative direction to seasonal budget allocation \u2014 achieving **25% traffic growth** and **30% revenue increase**.",
+      "Trained and mentored 6 interns across campaign execution, audience strategy, and performance analytics; all 6 were subsequently retained as full-time performance marketing team members."
+    ],
+    "omnicom_media_group_annalect": [
+      "Developed a user segmentation strategy grounded in qualitative research for a major US Liquor Brand, reallocating spend to highest-intent cohorts and reducing overall ad budget by **20%** with zero performance impact.",
+      "Designed and implemented a performance reporting framework with automated error detection, reducing MIS preparation time by **25%** and enabling a structured weekly insights cadence across the marketing team."
+    ],
+    "streamlyn_semisoft_private_limited": [
+      "Applied data-driven demographic and geo-targeting across display ad campaigns, achieving a **20% improvement in conversion rate** and consistently outperforming category performance benchmarks.",
+      "Designed and rolled out campaign management SOPs \u2014 covering naming conventions, trafficking standards, and QA protocols \u2014 boosting operational efficiency by **20%** across multiple publisher websites.",
+      "Delivered full-cycle ad campaigns on Google Campaign Manager (DCM), managing setup, creative trafficking, frequency optimisation, and performance reporting \u2014 driving a **30% increase in revenue**.",
+      "Produced digital marketing content for Streamlyn Academy covering ad operations and campaign best practices, driving a **35% lift in email subscriptions** and growing the brand audience pipeline."
+    ],
+    "freelancing": [
+      "Managed end-to-end Google Ads and Meta Ads (Facebook) campaigns for a local real estate business \u2014 handling creative briefing, audience targeting, bidding, and optimisation \u2014 achieving a **20% conversion rate increase** and significant revenue growth.",
+      "Revamped landing pages through iterative A/B testing and customer segmentation analysis, boosting lead generation by **25%** and progressively reducing Cost Per Lead (CPL) through data-driven iteration."
+    ]
+  }
+}
